@@ -18,8 +18,17 @@ bioRxiv:
 |---|---|
 | `docker/` | A docker recipe file and README documenting how to use ambisim with docker. |
 | `example/` | An example of running ambisim on a toy example. |
-| `ipynb/` | Jupyter notebooks used to process data and produce figures. |
-| `scripts` | Bash scripts, primarily used for running ambisim and genotype-based demultiplexing methods. |
+| `ipynb/` | Jupyter notebooks used to process data and produce figures. `ipynb/figures/README.md` maps each figure to its notebook; `ipynb/figures/preprint/` holds the figure code as it was for the preprint. |
+| `scripts/` | Bash scripts for running ambisim and the demultiplexing methods (`ambisim/`, `template_demux/`, `real_data/`), and the Python scripts that build the supplementary tables and the variant-consistency analyses (`analysis/`). |
+
+## Data
+
+Per-droplet demultiplexing calls, per-nucleus variant consistency, the simulation inputs and cell-type profiles, the
+values plotted in every figure panel and the supplementary tables are deposited at Zenodo:
+[https://doi.org/10.5281/zenodo.25074907](https://doi.org/10.5281/zenodo.25074907)
+
+Sequencing reads and alignments for the fibroblast dataset are on the IGVF data portal (accessions in Supplementary
+Table S15). The aorta data are from GEO GSE228428 (Adelus et al.).
 
 ## Variant consistency
 
