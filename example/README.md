@@ -5,7 +5,7 @@ you check that ambisim is installed and working before you simulate your own des
 
 ## What it simulates
 
-- **Cell-type profiles:** the 7 fibroblast cell types used in the paper (IGVF reprogramming day 0, Table SX). The
+- **Cell-type profiles:** the 7 fibroblast cell types used in the paper (IGVF reprogramming day 0, Table S10). The
   gene and peak probabilities are restricted to chromosome 22. The last column of each probability file is the
   ambient profile, estimated from empty droplets.
 - **Donors:** 4 public 1000 Genomes samples (HG00096, HG00171, HG00512, NA18486). The file contains chr22
