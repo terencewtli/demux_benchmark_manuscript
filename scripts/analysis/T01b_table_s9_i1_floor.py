@@ -1,6 +1,6 @@
-# Table SY (Reviewer 1, comment 5): background I1 rate from sequencing/alignment error, measured in the
+# Table S9 (Reviewer 1, comment 5): background I1 rate from sequencing/alignment error, measured in the
 # prop_doub simulations scored against the true donor assignments (0% ambient = error only).
-# Usage: python scripts/T01b_table_sy_i1_floor.py [outdir] [max_doublet_pct]
+# Usage: python scripts/T01b_table_s9_i1_floor.py [outdir] [max_doublet_pct]
 # max_doublet_pct defaults to 30 to match the paper's doublet-rate design (0-30%).
 import glob
 import sys

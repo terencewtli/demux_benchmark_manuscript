@@ -113,7 +113,9 @@ for name, ds, label in [('Table_S5_demux_fibroblast', 'ipsc', 'fibroblast'), ('T
                           'dataset (current calls; donor labels as in Fig 4).'])
 
 
-### S10: ambisim cell types (Table SX), S12: ambisim compute (Table SZ), S13: accuracy spread (R2 rec 7)
+### ambisim cell types, ambisim compute, accuracy spread (R2 rec 7).
+### Output stems below use the draft numbering; in the published supplement these are
+### Table S14 (cell types), Table S15 (compute) and Table S4 (accuracy spread).
 write_table(pd.read_csv(f'{revdir}/tables/TableSX_ambisim_celltypes.tsv', sep='\t'), 'Table_S10_ambisim_celltypes', [
     'Cell types used as ambisim templates: 7 clusters of the day 0 fibroblast library (Seurat, resolution 0.2), their frequencies,',
     'detected genes/peaks and top markers. Gene and peak probabilities are summed counts per cluster; the ambient profile is',
