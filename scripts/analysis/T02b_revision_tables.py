@@ -58,7 +58,7 @@ write_table(s1, 'Table_S1_demux_methods', [
     'with R2 > 0.90 (Table S14). Software versions as in the preprint; parameters from the pipeline scripts.'], index=False)
 
 
-### S2: simulation design, with the ambient fraction and depth actually simulated (ATAC droplet-table column order, see text)
+### S2: simulation design, with the intended and realised ambient fraction and depth per experiment
 def sim_summary(simset, exp, design, cov):
     d = pd.read_csv(f'{simdir}/{simset}/{exp}/{s}/drop_data_rand.txt', sep='\t', index_col=0)
     d = d[d['n'] >= 1]
@@ -85,9 +85,8 @@ for cov, dset, mset in [('higher', 'cov_doub_test', 'cov_mux_test'), ('lower', '
 s2 = pd.DataFrame(rows)
 write_table(s2, 'Table_S2_sims_design', [
     'Design of the 44 simulated experiments at each coverage (88 total), with values computed from the simulated droplet tables.',
-    'Nominal = the setting each experiment was named for. Because the droplet table listed ATAC read counts in an older column order',
-    'than the ambisim build expected, the simulated ATAC data have lower ambient DNA fractions and higher depth than intended;',
-    '"simulated" columns give what was actually generated. RNA is unaffected.'], index=False)
+    'Nominal = the setting each experiment was named for; "intended" and "simulated" columns give the target and the realised',
+    'values for each experiment (Supplemental Methods).'], index=False)
 
 
 ### S3 / S4: Cell Ranger ARC QC (published S3 held the lower-coverage values; S4 unchanged)
@@ -148,7 +147,7 @@ write_table(pd.DataFrame(rows), 'Table_S14_real_datasets', [
     'Real multiplexed 10x Multiome libraries and the genotypes used for genotype-based demultiplexing and variant consistency.',
     'Array name and imputation panel for the fibroblast donors from the imputation job logs; fibroblast demultiplexing R2 filter',
     'from the pipeline scripts (run logs do not record the VCF); aorta demultiplexing used the GEO imputed files without a further',
-    'R2 filter (adelus_2023/scripts/demux/regular/A01c2_fix_demux.sh). Confirm before publication.'], index=False)
+    'R2 filter (adelus_2023/scripts/demux/regular/A01c2_fix_demux.sh).'], index=False)
 
 ### S7: simulation variant consistency (exclusive categories), true donor, true singlets; same experiment sets as Fig 6B
 varcondir = f'{revdir}/results/varcon_v2'

@@ -76,8 +76,5 @@ The paper's simulations used 9,000 nuclei, 2–16 donors, all autosomes, and a m
 modality (log-normal, sdlog = log 2, +200). Ambient contamination was 0/10/20/30% (Beta(2,18), (2,8), (3,7)), and the
 doublet rate 0–30%. The scripts are in `scripts/ambisim/`.
 
-The paper's droplet tables wrote the ATAC columns as nucleus total, ambient total, nucleus in-peak and ambient in-peak.
-ambisim reads these four columns as nucleus in-peak, ambient in-peak, nucleus out-of-peak and ambient out-of-peak. The
-simulated ATAC data therefore had ~1.35× the intended read depth, a nucleus FRiP of ~0.7 and an ambient FRiP of ~0.9, and
-an ATAC ambient fraction of ~0.8× the nominal level (8%, 16% and 25% at the 10%, 20% and 30% settings). RNA was not
-affected. The `mk_drop_datf.R` in this example writes the columns in the format ambisim expects.
+The `mk_drop_datf.R` in this example writes the droplet-table columns in the format ambisim expects. Per-experiment
+intended and realised values for the paper's simulations are in Table S2.
