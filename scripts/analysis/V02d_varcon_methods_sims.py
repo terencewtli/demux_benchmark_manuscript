@@ -5,7 +5,7 @@ import pandas as pd
 sys.path.insert(0, '/u/project/cluo/terencew/claude/demux/revisions/scripts')
 from V01a_varcon_reruns import build, cats
 
-### Per-method variant consistency tables for the lower-coverage doublet simulations (new Fig 6E, Table S7 inputs), from the
+### Per-method variant consistency tables for the lower-coverage doublet simulations (new Fig 6E, Table S10 inputs), from the
 ### recomputed per-donor tables (V02a, exclusive categories) and the A01a calls (same calls as Figs 2-3, reruns included).
 ### Same lookup as V01a; output layout as the original per-method files:
 ###   results/varcon_v2/prop_doub/<exp>/<mod>/<exp>_cov<c>_<method>.csv  (C1 C2 I1 I2 donor; index <barcode>)

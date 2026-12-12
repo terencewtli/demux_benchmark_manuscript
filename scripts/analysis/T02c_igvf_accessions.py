@@ -4,7 +4,7 @@ import os
 import re
 import pandas as pd
 
-### Table S15: IGVF data portal accessions for the fibroblast dataset (ys1 pilot, 10x Multiome, days 0 and 3).
+### Table S13: IGVF data portal accessions for the fibroblast dataset (ys1 pilot, 10x Multiome, days 0 and 3).
 ### One sheet per file type, each listing the D0 and D3 accessions, plus an "overview" sheet of the file sets.
 ### Source: the portal snapshot written by the igvf/submit tracker (results/tracker/portal_*.json).
 ### The snapshot is a point-in-time copy; re-pull it before submission so status / controlled_access are current.

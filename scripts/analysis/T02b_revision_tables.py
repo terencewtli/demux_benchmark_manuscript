@@ -55,7 +55,7 @@ s1['Key parameters'] = s1['Method'].map(lambda m: details[m][2])
 s1['Modifications'] = s1['Method'].map(lambda m: details[m][3])
 write_table(s1, 'Table_S1_demux_methods', [
     'Demultiplexing methods benchmarked, with the modes and parameters used. Genotype-based modes used imputed genotypes',
-    'with R2 > 0.90 (Table S14). Software versions as in the preprint; parameters from the pipeline scripts.'], index=False)
+    'with R2 > 0.90 (Table S6). Software versions as in the preprint; parameters from the pipeline scripts.'], index=False)
 
 
 ### S2: simulation design, with the intended and realised ambient fraction and depth per experiment

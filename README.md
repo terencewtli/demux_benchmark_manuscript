@@ -28,7 +28,7 @@ values plotted in every figure panel and the supplementary tables are deposited 
 [https://doi.org/10.5281/zenodo.25074907](https://doi.org/10.5281/zenodo.25074907)
 
 Sequencing reads and alignments for the fibroblast dataset are on the IGVF data portal (accessions in Supplementary
-Table S15). The aorta data are from GEO GSE228428 (Adelus et al.).
+Table S13). The aorta data are from GEO GSE228428 (Adelus et al.).
 
 ## Variant consistency
 
